@@ -1,0 +1,9 @@
+
+pandas
+numpy
+pyarrow
+pyyaml
+boto3
+python-dotenv
+pytest
+sqlalchemy
