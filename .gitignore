@@ -16,7 +16,7 @@ env/
 *.key
 
 # Data files - do not upload datasets
-data/raw/*
+data/raw/*.csv
 data/batch_001/*
 data/batch_002/*
 data/silver/*
