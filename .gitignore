@@ -43,3 +43,5 @@ data/quarantine/*
 # OS
 .DS_Store
 Thumbs.db
+
+.venv/
